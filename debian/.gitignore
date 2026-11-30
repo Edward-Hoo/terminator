@@ -1,0 +1,5 @@
+/terminator/
+/files
+*.log
+*.debhelper*
+*.substvars

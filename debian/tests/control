@@ -1,0 +1,3 @@
+Test-Command: xvfb-run -a terminator --help
+Depends: @, xauth, xvfb
+Restrictions: superficial, allow-stderr
